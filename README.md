@@ -7,11 +7,11 @@
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 **Ainaa** is a production-ready "software mirror" designed for high-end digital mirror hardware. It leverages **100% Local Inference** for its core computer vision pipeline, ensuring zero latency and absolute user privacy.
 
-### 🚀 Pro Features
+###  Pro Features
 - **Studio Mode (New)**: Uses MediaPipe Selfie Segmentation to replace messy room backgrounds with a sleek, dark studio gradient in real-time.
 - **Gesture Control (New)**: Interact touch-free! Simply show an "Open Palm" gesture to Ainaa to trigger an instant outfit and style analysis.
 - **Biomechanical Posture Engine**: Tracks 33 skeletal landmarks to monitor neck inclination, shoulder tilt, and spine alignment with a live 0-100 composite score.
@@ -26,7 +26,7 @@
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 Ainaa uses a distributed dual-layer architecture:
 
@@ -35,7 +35,7 @@ Ainaa uses a distributed dual-layer architecture:
 
 ---
 
-## ⚡ Getting Started (Local Development)
+##  Getting Started (Local Development)
 
 ### Prerequisites
 - Node.js (v18+)
@@ -73,7 +73,7 @@ Ensure you allow microphone and camera access.
 
 ---
 
-## 🎙️ Voice Commands
+##  Voice Commands
 
 Once the interface loads, click **"TAP TO ENABLE VOICE"** (a browser requirement). Then, use the wake word **"Hey"** followed by a command:
 
@@ -86,7 +86,7 @@ Once the interface loads, click **"TAP TO ENABLE VOICE"** (a browser requirement
 
 ---
 
-## 🧠 Smart Fallback System (Gemini)
+##  Smart Fallback System (Gemini)
 
 By default, outfit analysis and chat run locally using sophisticated OpenCV segmentation and contextual rule engines.
 
@@ -101,7 +101,7 @@ If your quota is depleted, Ainaa silently falls back to local models without cra
 
 ---
 
-## 🛠️ Built With
+##  Built With
 * **Frontend**: React, Vite, Vanilla CSS Design System, WebRTC, Web Speech API
 * **Backend**: Python, FastAPI, WebSockets
 * **Computer Vision**: OpenCV, MediaPipe Tasks API
