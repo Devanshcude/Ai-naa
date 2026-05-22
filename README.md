@@ -1,6 +1,6 @@
 <div align="center">
   <br />
-  <h1>🪞 Ainaa (Aether Mirror Pro)</h1>
+  <h1> Ainaa (Aether Mirror Pro)</h1>
   <p><strong>Reflecting the Best Version of You</strong></p>
   <p>An AI-powered Smart Mirror that tracks posture, profiles styling traits, and enables touch-free interaction using high-performance Edge AI and Computer Vision.</p>
 </div>
